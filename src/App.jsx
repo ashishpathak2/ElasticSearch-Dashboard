@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useDashboardData } from './hooks/useElasticsearch'
+import { useDashboardData } from './hooks/UseElasticSearch'
 import { fmt, COLORS } from './utils/format'
 
 import KPICard from './components/KPICard'
